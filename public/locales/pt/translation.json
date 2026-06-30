@@ -1,0 +1,307 @@
+{
+  "nav": {
+    "personal": "Pessoal",
+    "business": "Empresas",
+    "about": "Sobre",
+    "newsroom": "Sala de imprensa",
+    "contact": "Contato",
+    "download": "Baixar aplicativo"
+  },
+  "footer": {
+    "title": "Baixe o app MansaSend",
+    "subtitle": "Escaneie. Pague. Pronto. — Disponível para Android e iOS",
+    "rights": "Todos os direitos reservados.",
+    "tagline": "Atendendo a Guiné e a África com pagamentos digitais seguros."
+  },
+  "home": {
+    "hero": {
+      "tag": "Pagamentos digitais · Guiné e África",
+      "mobile": "Pagamentos simples para todos.",
+      "desktop": "Pagamentos simples<br /><span class='text-[#1c75bc]'>para todos.</span>",
+      "desc": "O MansaSend traz pagamentos digitais rápidos, seguros e acessíveis para a Guiné e além. Escaneie um código QR, envie dinheiro ou pague contas — tudo em segundos.",
+      "action": "Escaneie. Pague. Pronto.",
+      "cta_download": "Baixe o app grátis",
+      "cta_learn": "Saiba mais"
+    },
+    "stats": {
+      "downloads": "Downloads do app",
+      "uptime": "Disponibilidade",
+      "speed": "Velocidade de transferência",
+      "rating": "Avaliação do app"
+    },
+    "features": {
+      "tag": "O que oferecemos",
+      "title": "Tudo o que você precisa para<br /><span class='text-[#1c75bc]'>pagar e receber</span>",
+      "desc": "De pagamentos por QR para vendedores de mercado a pagamentos em massa para empresas — o MansaSend tem uma ferramenta para cada transação.",
+      "qr": "Escanear e pagar via QR",
+      "qr_desc": "Escaneie. Pague. Pronto. — pague qualquer comerciante em segundos.",
+      "mom": "Mobile Money",
+      "mom_desc": "Conectado perfeitamente ao mobile money para transferências instantâneas.",
+      "sec": "Segurança de nível bancário",
+      "sec_desc": "Protegido por criptografia de nível militar e autenticação multifator.",
+      "inst": "Transferências instantâneas",
+      "inst_desc": "Envie dinheiro para qualquer lugar da Guiné em menos de 3 segundos.",
+      "bill": "Pagamento de contas",
+      "bill_desc": "Pague contas de serviços públicos em segundos sem sair de casa.",
+      "biz": "Ferramentas para empresas",
+      "biz_desc": "Gerencie pagamentos em massa, faturamento e liquidações."
+    },
+    "steps": {
+      "tag": "Como começar",
+      "title": "Pronto para usar em<br /><span class='text-[#1c75bc]'>menos de 5 minutos</span>",
+      "step1": "Baixe o app",
+      "step1_desc": "Obtenha o MansaSend na Google Play ou na App Store. Leva menos de um minuto para instalar.",
+      "step2": "Crie sua conta",
+      "step2_desc": "Cadastre-se com seu número de telefone e conclua uma verificação de identidade rápida.",
+      "step3": "Adicione dinheiro",
+      "step3_desc": "Carregue sua carteira via mobile money, transferência bancária ou dinheiro em um agente próximo a você.",
+      "step4": "Escaneie. Pague. Pronto.",
+      "step4_desc": "Escaneie qualquer código QR do MansaSend ou digite um número de telefone para enviar dinheiro instantaneamente."
+    },
+    "download": {
+      "tag": "Baixe agora",
+      "title": "Seu dinheiro,<br />sempre no seu bolso",
+      "desc": "Junte-se a milhares de pessoas em toda a Guiné que pagam de forma mais inteligente todos os dias com o MansaSend. Gratuito para baixar, sem taxas ocultas."
+    },
+    "testimonials": {
+      "tag": "Histórias reais",
+      "title": "O que nossos usuários dizem",
+      "user1": "O MansaSend me ajuda a receber pagamentos mais rápido. Sem mais esperar por dinheiro em espécie — os clientes escaneiam e pagam, e o valor cai imediatamente na minha conta.",
+      "user2": "Antes do MansaSend, eu perdia clientes que não tinham dinheiro em espécie. Agora eu só mostro meu código QR. Minha renda aumentou 30% no primeiro mês.",
+      "user3": "As ferramentas para empresas são incríveis. Posso ver todas as minhas vendas em um só lugar e transferir para minha conta bancária quando quiser."
+    },
+    "cta": {
+      "title": "Pronto para pagar<br /><span class='text-[#1c75bc]'>de forma inteligente?</span>",
+      "desc": "Junte-se a milhares de usuários e comerciantes em toda a Guiné que confiam no MansaSend para cada pagamento."
+    },
+    "bulk": {
+      "title": "Tornamos as<br /><span class='text-[#1c75bc]'>transferências em massa mais fáceis!</span>",
+      "sub": "Simplifique a folha de pagamento e pagamentos em massa"
+    },
+    "coming": {
+      "title": "O MansaSend está chegando<br /><span class='text-[#1c75bc]'>à App Store</span>",
+      "desc": "Usuários de iOS — não nos esquecemos de vocês. O MansaSend para iPhone está a caminho. Deixe seu e-mail para ser o primeiro a saber.",
+      "placeholder": "Digite seu e-mail",
+      "btn": "Avise-me",
+      "note": "Sem spam. Só entraremos em contato quando lançarmos."
+    }
+  },
+  "personal": {
+    "hero": {
+      "tag": "Conta pessoal",
+      "title": "A experiência <br /> <span class='text-[#1c75bc]'>Frontstage</span>",
+      "desc": "Integração nativa em GNF, 'Escanear para Pagar' de transação rápida, e um hub centralizado para todos os seus serviços diários essenciais e pagamento de contas."
+    },
+    "pillars": {
+      "social": "Finanças Sociais",
+      "social_sub": "Chat to Pay e dividir conta",
+      "rapid": "Transação Rápida",
+      "rapid_sub": "QR universal 'Escanear para Pagar'",
+      "daily": "Utilidade Diária",
+      "daily_sub": "Eletricidade · Água · TV · CANAL+"
+    },
+    "showcase": {
+      "tag": "A interface",
+      "title": "Um hub para <span class='text-[#1c75bc]'>finanças do dia a dia</span>"
+    },
+    "features": {
+      "tag": "Arquitetura central do produto",
+      "title": "Finanças Sociais. <span class='text-[#1c75bc]'>Utilidade Diária.</span> <br class='hidden md:block' /> Transação Rápida.",
+      "chat": "Chat to Pay",
+      "chat_desc": "Solicite e transfira fundos diretamente dentro de threads de chat integradas, mantendo os pagamentos sociais e descomplicados.",
+      "split": "Dividir conta",
+      "split_desc": "Divida contas, assinaturas e despesas em grupo facilmente com amigos e colegas em segundos.",
+      "qr": "Escanear e pagar via QR",
+      "qr_desc": "'Escanear para Pagar' de transação rápida com suporte universal a código QR para pagamentos a comerciantes, mesmo offline.",
+      "airtime": "Crédito e dados",
+      "airtime_desc": "Recarregue rapidamente seu crédito de celular e pacotes de dados diretamente da sua carteira MansaSend.",
+      "bills": "Pagamento de contas",
+      "bills_desc": "Um hub centralizado para serviços diários essenciais, incluindo Eletricidade, Água e assinaturas de TV.",
+      "subs": "Assinaturas",
+      "subs_desc": "Pague assinaturas de entretenimento e mídia como CANAL+ e Netflix instantaneamente a partir da sua carteira."
+    },
+    "cta": {
+      "title": "Pronto para começar?",
+      "desc": "Baixe o MansaSend e abra sua conta gratuita em menos de 2 minutos."
+    }
+  },
+  "business": {
+    "hero": {
+      "title": "O <span class='text-[#1c75bc]'>trilho estratégico</span> <br class='hidden md:block' /> para empresas africanas",
+      "desc": "Construído sobre a infraestrutura da <span class='font-bold text-white'>Onafriq</span>, você se conecta uma vez e movimenta dinheiro por boa parte da África."
+    },
+    "rails": {
+      "mobile": "Trilhos de mobile money",
+      "mobile_desc": "Conecte-se facilmente ao MTN MoMo, Orange Money e mais de 40 redes africanas de pagamento móvel.",
+      "bulk": "Pagamentos em massa",
+      "bulk_desc": "Pague salários, comissões e faturas de fornecedores a centenas de destinatários instantaneamente e de uma só vez.",
+      "agent": "Trilhos de banco por agentes",
+      "agent_desc": "Aproveite uma vasta rede de banco por agentes em países selecionados para depósitos e saques de dinheiro seguros."
+    },
+    "cta": {
+      "title": "Pronto para expandir <br class='sm:hidden' /> <span class='text-[#1c75bc]'>seu negócio?</span>",
+      "desc": "Conecte sua empresa ao MansaSend. Tenha acesso a trilhos de mobile money, pagamentos em massa e mais de 40 mercados africanos.",
+      "btn": "Fale com nossa equipe de vendas",
+      "btn2": "Saiba mais"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Sobre nós",
+      "desc": "Um nome enraizado no poder e na identidade africana, refletindo a força de um <span class='font-bold text-[#1c75bc]'>\"Mansa\"</span> ou rei. Somos uma fintech moderna dedicada a transformar o cenário financeiro da Guiné e além."
+    },
+    "mission": {
+      "title": "Um palco frontal para a Guiné. <br /> <span class='text-[#1c75bc]'>Bastidores para a África.</span>",
+      "p1": "O MansaSend não é apenas um app; é o cenário financeiro moderno que começa bem aqui na Guiné. Nossa arquitetura central do produto é composta por três pilares fundamentais: <span class='font-medium text-[#03060d]'> Finanças Sociais</span> (Chat to Pay e dividir conta), <span class='font-medium text-[#03060d]'> Utilidade Diária</span> (crédito, dados, água, eletricidade, TV e assinaturas como CANAL+ e Netflix), e <span class='font-medium text-[#03060d]'> Transação Rápida</span> (escaneamento universal de código QR).",
+      "p2": "Funcionamos como a interface financeira de palco frontal, profundamente integrada com a <span class='font-medium text-[#03060d]'>Onafriq</span> — uma rede de pagamentos pan-africana. Essa \"divisão de trabalho\" estratégica permite que o MansaSend se concentre em uma experiência de usuário perfeita, enquanto a Onafriq cuida da complexa conformidade nos bastidores, licenças bancárias e exigências de KYC."
+    },
+    "pillars": {
+      "innovation": "Inovação",
+      "innovation_desc": "Contamos com tecnologias avançadas para nutrir um ambiente de trabalho voltado à inovação. Combinamos integração nativa em GNF, Chat-to-Pay e escaneamento de QR instantâneo para manter nossa plataforma à frente.",
+      "community": "Comunidade",
+      "community_desc": "Fortalecemos nossa sinergia criando uma comunidade vibrante com pessoas e culturas incríveis. O MansaSend conecta vendedores de mercado, motoristas de moto-táxi e famílias por meio de um ecossistema financeiro seguro e compartilhado.",
+      "entrepreneurship": "Empreendedorismo",
+      "entrepreneurship_desc": "Criamos oportunidades e resolvemos dores com colaboração e paixão pelo setor. De ferramentas de pagamento em massa a trilhos de mobile money, damos aos empreendedores as ferramentas de que precisam para prosperar e expandir por toda a África."
+    },
+    "synergy": {
+      "title": "Nossa sinergia em ação",
+      "desc": "Capacitando empresas e comunidades locais da Guiné."
+    }
+  },
+  "newsroom": {
+    "hero": {
+      "title": "SALA DE IMPRENSA",
+      "desc": "Fique por dentro dos lançamentos de produtos, parcerias e iniciativas comunitárias mais recentes do MansaSend."
+    },
+    "card1": {
+      "tag": "Parceria",
+      "title": "MansaSend se conecta à Onafriq, desbloqueando pagamentos pan-africanos",
+      "desc": "Ao se conectar à rede Onafriq, o MansaSend ganha acesso a mais de 40 mercados africanos, permitindo transações transfronteiriças contínuas para nossos usuários."
+    },
+    "card2": {
+      "tag": "Eventos",
+      "title": "MansaSend lança Desafio Nacional de Inovação para jovens guineenses",
+      "desc": "Em parceria com hubs de tecnologia locais, esta competição convida jovens empreendedores a desenvolver soluções para a inclusão financeira em toda a Guiné."
+    },
+    "card3": {
+      "tag": "Produto",
+      "title": "Apresentando juros diários para cada carteira MansaSend",
+      "desc": "Estamos redefinindo a experiência da carteira. Seu dinheiro agora trabalha para você, gerando juros diários enquanto mantém liquidez total para transações."
+    },
+    "load_more": "Carregar mais artigos"
+  },
+  "contact": {
+    "hero": {
+      "title": "Contato",
+      "desc": "Estamos aqui para ajudar. Seja para suporte técnico, uma consulta empresarial, ou para saber mais sobre o MansaSend, nossa equipe está pronta para ajudar."
+    },
+    "cards": {
+      "faqs": "Perguntas frequentes",
+      "faqs_desc": "Navegue pelas nossas perguntas frequentes. Encontre respostas instantâneas sobre transações, taxas e segurança da conta.",
+      "support": "Reportar um problema",
+      "support_desc": "Está enfrentando um bug, uma transação falha ou uma falha técnica? Avise nossa equipe de engenharia imediatamente.",
+      "sales": "Consulta empresarial",
+      "sales_desc": "Interessado em integrar sua empresa aos trilhos de pagamento pan-africanos do MansaSend ou às soluções de pagamento em massa?"
+    },
+    "form": {
+      "title": "Envie-nos uma mensagem",
+      "desc": "Preencha o formulário abaixo e entraremos em contato o mais breve possível.",
+      "name_label": "Nome completo",
+      "name_placeholder": "Digite seu nome completo",
+      "email_label": "Endereço de e-mail",
+      "email_placeholder": "voce@exemplo.com",
+      "subject_label": "Assunto",
+      "subject_placeholder": "Selecione um assunto...",
+      "message_label": "Mensagem",
+      "message_placeholder": "Conte-nos como podemos ajudar...",
+      "submit": "Enviar mensagem"
+    },
+    "details": {
+      "title": "Informações de contato",
+      "desc": "Sinta-se à vontade para entrar em contato diretamente usando os detalhes abaixo.",
+      "email_label": "Envie um e-mail",
+      "phone_label": "Ligue para nós",
+      "location_label": "Nossa localização"
+    }
+  },
+  "privacy": {
+    "header": {
+      "title": "Política de Privacidade",
+      "version": "Versão 1.2 | Maio de 2026"
+    },
+    "intro": "Na MansaSend Digital Services Limited (MansaSend), a privacidade de nossos clientes, usuários de nossos serviços, e seus Dados Pessoais é de extrema importância para nós. E em linha com essa resolução, desenvolvemos esta Política de Privacidade para explicar nossas práticas de privacidade, particularmente sobre como coletamos, processamos, retemos, compartilhamos e protegemos seus Dados Pessoais quando você visita nosso site, instalações ou usa nossas plataformas digitais (coletivamente, \"a Plataforma\" ou \"Serviços\"), bem como seus direitos como titular dos dados.",
+    "section1": {
+      "title": "1. Base legal para o processamento de seus dados",
+      "desc": "Dependendo das circunstâncias de nossas interações com você, nossa base legal para processar seus dados pessoais pode ser uma das seguintes:",
+      "item1": "Para a execução de um contrato que temos ou estamos prestes a firmar com você;",
+      "item2": "Com base no seu consentimento; ou",
+      "item3": "Por nosso interesse comercial legítimo ou o de um terceiro."
+    },
+    "section2": {
+      "title": "2. Consentimento",
+      "desc": "Ao abrir uma conta e usar o Serviço MansaSend, você consente explicitamente com a coleta, armazenamento e processamento de seus dados pessoais conforme descrito nesta política. Você pode retirar seu consentimento a qualquer momento entrando em contato com nossa equipe de suporte; no entanto, isso pode impedi-lo de utilizar recursos importantes da plataforma, como enviar ou receber dinheiro."
+    },
+    "section3": {
+      "title": "3. Quais Dados Pessoais coletamos?",
+      "desc": "Coletamos Dados Pessoais sobre você quando você usa os serviços oferecidos em nosso site e plataforma digital, incluindo o seguinte:",
+      "item1_title": "Informações de cadastro:",
+      "item1_desc": "Coletamos Dados Pessoais sobre você quando você usa os serviços oferecidos em nosso site e plataforma digital, incluindo, mas não se limitando a: informações de cadastro, informações de transação, dados pessoais de participantes, informações de imagem e informações de terceiros. Isso pode incluir dados de KYC, como sua Identidade Nacional, Passaporte ou dados biométricos, para cumprir as regulamentações financeiras locais da Guiné.",
+      "item2_title": "Informações de transação:",
+      "item2_desc": "Quando você usa nossa plataforma digital para enviar e receber dinheiro, fazer compras de comerciantes, pagar contas (incluindo serviços públicos como Eletricidade, Água, CANAL+ e Netflix), depositar e sacar dinheiro, coletamos informações sobre a transação. Isso inclui os valores, os detalhes do destinatário e os provedores específicos de mobile money usados (como MTN MoMo ou Orange Money).",
+      "item3_title": "Dados de dispositivo e uso:",
+      "item3_desc": "Podemos coletar informações sobre seu dispositivo, endereços IP, tipos de navegador e identificadores de dispositivos móveis. Isso nos permite otimizar nossa infraestrutura de backend, detectar fraudes precocemente e proporcionar uma experiência contínua em toda a rede de trilhos da Onafriq."
+    },
+    "section4": {
+      "title": "4. Segurança e Proteção de Dados",
+      "desc": "Operamos uma estrutura de backend robusta utilizando criptografia de nível militar, protocolos de segurança avançados e autenticação multifator. Nossos sistemas seguem controles básicos de combate à lavagem de dinheiro (AML), sistemas de detecção de fraude e registros de auditoria abrangentes exigidos pelas regulamentações financeiras pan-africanas. Esse \"imperativo de bastidores\" garante que seu dinheiro e dados pessoais permaneçam seguros enquanto processamos suas solicitações financeiras pelos trilhos de pagamento da Onafriq."
+    },
+    "section5": {
+      "title": "5. Seus Direitos",
+      "desc": "Sob as leis de proteção de dados aplicáveis, você tem o direito de solicitar acesso, retificação ou exclusão de seus dados pessoais. Você também tem o direito de restringir ou se opor ao nosso processamento de seus dados. Para exercer qualquer um desses direitos, entre em contato diretamente com nosso encarregado de proteção de dados em <a href=\"mailto:privacy@mansasend.com\" class=\"text-[#1c75bc] hover:underline font-medium\">privacy@mansasend.com</a>."
+    },
+    "endnote": "Última atualização: 25 de maio de 2026. Podemos atualizar esta Política de Privacidade periodicamente para refletir mudanças em nossas práticas ou exigências legais. Recomendamos que você revise esta página periodicamente."
+  },
+  "terms": {
+    "header": {
+      "title": "Termos e Condições",
+      "version": "Versão 1.2 | Maio de 2026"
+    },
+    "welcome": {
+      "title": "Bem-vindo ao MansaSend!",
+      "desc": "O serviço MansaSend, o site e/ou aplicativo de software (coletivamente, o \"Serviço\") permite que você transfira fundos entre sua carteira de mobile money (MTN MoMo ou Orange Money) e sua carteira MansaSend, bem como para a carteira/conta de outro usuário. Ele permite que você acesse e use o serviço de pagamento por QR Code (Quick Response) interoperável do MansaSend. Também permite que você, por meio de sua carteira, conta ou cartão de débito/crédito compatível, pague por utilidades diárias e assinaturas instantaneamente."
+    },
+    "section1": {
+      "title": "1. Uso do Serviço",
+      "desc1": "Ao se cadastrar e usar o Serviço, você concorda em estar vinculado a estes Termos. Você declara que tem idade legal para celebrar um contrato vinculante e tem plena capacidade e autoridade para aceitar estes Termos.",
+      "desc2": "Você concorda em usar o Serviço exclusivamente para fins lícitos e em conformidade com todas as leis, regulamentações e políticas aplicáveis na Guiné e em qualquer jurisdição da qual ou para a qual você esteja realizando transações."
+    },
+    "section2": {
+      "title": "2. Integração Pan-Africana (Nosso Trilho Estratégico)",
+      "desc": "O MansaSend não opera sozinho. No núcleo de nossa arquitetura está uma parceria estratégica com a rede de pagamentos pan-africana Onafriq. Ao usar nosso serviço, você reconhece que o MansaSend fornece a interface financeira de palco frontal para a Guiné (o Produto), enquanto a Onafriq atua como o trilho de pagamento de bastidores, fornecendo conformidade, licenciamento bancário completo e KYC desde o primeiro dia em todo o continente. Essa \"divisão de trabalho\" permite que você movimente dinheiro com segurança e instantaneamente através de fronteiras."
+    },
+    "section3": {
+      "title": "3. Responsabilidades da Conta",
+      "item1": "Você é o único responsável por manter a confidencialidade das credenciais de login e do PIN de sua conta.",
+      "item2": "Você concorda em notificar o MansaSend imediatamente sobre qualquer uso não autorizado de sua conta ou qualquer outra violação de segurança.",
+      "item3": "O MansaSend não é responsável por qualquer perda ou dano decorrente do seu descumprimento desta obrigação de segurança.",
+      "item4": "Você deve usar suas informações de identidade genuínas durante o processo de cadastro, pois isso é exigido para nossos protocolos de conformidade KYC e AML."
+    },
+    "section4": {
+      "title": "4. Taxas, Transações e Liquidação",
+      "desc1": "Embora o MansaSend ofereça transferências gratuitas de carteira para carteira, taxas de rede padrão podem ser aplicadas ao transferir fundos para carteiras de mobile money (MTN/Orange) ou bancos locais. Essas taxas são exibidas claramente na sua tela antes que você confirme qualquer transação.",
+      "desc2": "A liquidação é geralmente instantânea dentro do ecossistema MansaSend. Transações roteadas por nossos trilhos de pagamento principais podem levar até 24 horas, dependendo do provedor de mobile money do destinatário, embora nos esforcemos para entregar em menos de 3 segundos, conforme nosso compromisso."
+    },
+    "section5": {
+      "title": "5. Limitação de Responsabilidade",
+      "desc": "Embora o MansaSend mantenha uma arquitetura de backend rigorosa com sistemas antifraude, registros de auditoria e painéis operacionais, não somos responsáveis por perdas causadas por:",
+      "item1": "Acesso não autorizado à sua conta devido à sua falha em manter seu PIN e dados de login seguros.",
+      "item2": "Falhas técnicas de provedores terceiros de mobile money (MTN MoMo ou Orange Money).",
+      "item3": "Eventos de força maior ou circunstâncias fora do nosso controle razoável."
+    },
+    "section6": {
+      "title": "6. Lei Aplicável e Resolução de Disputas",
+      "desc": "Estes Termos serão regidos e interpretados de acordo com as leis da República da Guiné. Qualquer disputa decorrente de ou relacionada a estes Termos será inicialmente tratada por meio de negociações amigáveis. Caso a disputa não possa ser resolvida, ela será encaminhada aos tribunais competentes de Conacri, Guiné."
+    },
+    "endnote": "Última atualização: 25 de maio de 2026. O MansaSend se reserva o direito de atualizar ou modificar estes Termos e Condições a qualquer momento sem aviso prévio. O uso continuado do Serviço por você constitui sua aceitação dos Termos atualizados."
+  }
+}

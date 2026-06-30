@@ -1,15 +1,221 @@
 @import "tailwindcss";
 
+/* ─── MansaSend Design Tokens ─── */
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
-    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  /* Brand Colors */
+  --color-ms-blue: #1c75bc;
+  --color-ms-blue-light: #2d8fd4;
+  --color-ms-blue-dark: #155a91;
+  --color-ms-navy: #03060d;
+  --color-ms-navy-light: #0d1829;
+  --color-ms-white: #ffffff;
+  --color-ms-gray-50: #f8fafc;
+  --color-ms-gray-100: #f1f5f9;
+  --color-ms-gray-200: #e2e8f0;
+  --color-ms-gray-400: #94a3b8;
+  --color-ms-gray-500: #64748b;
+  --color-ms-gray-600: #475569;
+  --color-ms-gray-700: #334155;
+  --color-ms-gray-900: #0f172a;
+
+  /* Typography — Plus Jakarta Sans as Bw Modelica substitute */
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Spacing */
+  --spacing-section: 5rem;
 }
 
-html,
-body {
-  @apply bg-white dark:bg-gray-950;
+/* ─── Base Styles ─── */
+html, body {
+  @apply bg-white;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
 
-  @media (prefers-color-scheme: dark) {
-    color-scheme: dark;
+/* ─── Scroll behavior ─── */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ─── Custom scrollbar ─── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #1c75bc;
+  border-radius: 3px;
+}
+
+/* ─── MansaSend Chevron Pattern (from brand guidelines) ─── */
+.ms-chevron-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10 8 L20 18 L30 8' stroke='%231c75bc' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round' opacity='0.18'/%3E%3Cpath d='M10 18 L20 28 L30 18' stroke='%231c75bc' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round' opacity='0.10'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 40px 40px;
+}
+
+.ms-chevron-pattern-white {
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10 8 L20 18 L30 8' stroke='%23ffffff' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round' opacity='0.12'/%3E%3Cpath d='M10 18 L20 28 L30 18' stroke='%23ffffff' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round' opacity='0.06'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 40px 40px;
+}
+
+/* ─── Gradient utilities ─── */
+.ms-gradient-hero {
+  background: linear-gradient(135deg, #03060d 0%, #0d1829 50%, #155a91 100%);
+}
+
+.ms-gradient-blue {
+  background: linear-gradient(135deg, #1c75bc 0%, #2d8fd4 100%);
+}
+
+/* ─── Animation utilities ─── */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(28, 117, 188, 0.4); }
+  50% { box-shadow: 0 0 0 16px rgba(28, 117, 188, 0); }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s ease forwards;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.6s ease forwards;
+}
+
+.animate-slide-right {
+  animation: slide-in-right 0.7s ease forwards;
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* ─── Delay utilities ─── */
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+
+/* ─── Initial hidden for animate-on-scroll ─── */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.animate-on-scroll.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ─── Reduced motion ─── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .animate-on-scroll {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ─── Button base ─── */
+.ms-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold text-white transition-all duration-200;
+  background: var(--color-ms-blue);
+}
+.ms-btn-primary:hover {
+  background: var(--color-ms-blue-light);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(28, 117, 188, 0.35);
+}
+
+.ms-btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold transition-all duration-200;
+  border: 2px solid var(--color-ms-blue);
+  color: var(--color-ms-blue);
+}
+.ms-btn-outline:hover {
+  background: var(--color-ms-blue);
+  color: white;
+  transform: translateY(-1px);
+}
+
+.ms-btn-white {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold transition-all duration-200 bg-white;
+  color: var(--color-ms-blue);
+}
+.ms-btn-white:hover {
+  background: var(--color-ms-gray-100);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* ─── Swipe hint hand nudge ─── */
+@keyframes swipe-hint-right {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(6px); }
+}
+@keyframes swipe-hint-left {
+  0%, 100% { transform: translateX(0) scaleX(-1); }
+  50% { transform: translateX(-6px) scaleX(-1); }
+}
+.animate-swipe-hint {
+  animation: swipe-hint-right 1.4s ease-in-out infinite;
+}
+.animate-swipe-hint.is-flipped {
+  animation: swipe-hint-left 1.4s ease-in-out infinite;
+}
+EOF
+echo "app.css done"
